@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Fraunces", ui-serif, Georgia, serif;
+  --color-paper: #f3f6f2;
+  --color-ink: #14221b;
+  --color-muted: #5c6b63;
+  --color-line: #d5e0d8;
+  --color-card: #ffffff;
+  --color-signal: #1b7a45;
+  --color-signal-ink: #f4fbf6;
+  --color-signal-soft: #e5f4eb;
+  --color-signal-bright: #8fdbb0;
+  --color-brass: #8a6a2f;
+  --color-brass-soft: #f6efdc;
+  --color-rail-fg: #e8f2ec;
+  --color-rail-muted: #93a89c;
+  --color-rail-line: #24362c;
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    line-height: 1.15;
+  }
+
+  ::selection {
+    background: var(--color-signal-soft);
+    color: var(--color-ink);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

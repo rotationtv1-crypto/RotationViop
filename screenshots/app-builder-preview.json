@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "RotationCall",
+      "hasCanvas": false,
+      "bodyTextLen": 1266,
+      "bodyTextHash": "78cadd383e97ad18c08c9a1013444e52a6c3a994e3c457164eebfe193b896299",
+      "bodyTextPrefix": "RotationCall DESK Go to… Ctrl K MAIN Home Add money Calls Messag",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "RotationCall",
+      "hasCanvas": false,
+      "bodyTextLen": 1023,
+      "bodyTextHash": "d8cf69babb444cf6989f285cbe3acb55ee16458f15f79435aae29e58488791c7",
+      "bodyTextPrefix": "RotationCall Calls Messages Knowledge base My plan Country Unite",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

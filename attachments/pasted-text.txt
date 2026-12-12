@@ -1,0 +1,28 @@
+skill-creator skill Set the number people see
+Choose a fixed caller ID, rotate it on every call, or rotate from your own list.
+
+3 min read
+In Pro mode
+Open VoIP and find the Caller ID panel.
+
+A fixed number
+Type the number, digits only, and press Save caller ID.
+Rotate number
+A different number is used on each call.
+Rotate from my numbers
+Paste your own numbers, one per line. Each call uses one of them.
+Clear caller ID
+Removes your setting.
+The dialer shows the active choice as ROTATE or POOL.
+
+In Basic mode
+On the Calls page, use Number people see, then press Save number.
+
+Good to know
+Use digits only, with the country code. The caller ID can be up to 32 characters.
+
+If the other person sees a different number, report the call with the reason Wrong caller ID.
+On this page
+In Pro mode
+In Basic mode
+Good to know
